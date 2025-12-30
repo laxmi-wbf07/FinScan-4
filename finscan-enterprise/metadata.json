@@ -1,0 +1,5 @@
+{
+  "name": "FinScan Enterprise",
+  "description": "A high-security institutional tool for verifying and extracting data from banking screenshots using Gemini AI, featuring forensic validation and duplicate detection.",
+  "requestFramePermissions": []
+}
